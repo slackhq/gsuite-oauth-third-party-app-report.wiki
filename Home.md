@@ -106,6 +106,7 @@ Just to give you some ideas, the process I came up with involves a combination o
 
 Here's an example of what the user will see:
 
+<img src="https://github.com/slackhq/gsuite-oauth-third-party-app-report/blob/master/images/app_block_example.png" width="60%" height="60%">
 
 To setup a custom message in G Suite:
 1. Navigate to https://admin.google.com
