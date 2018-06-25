@@ -27,7 +27,7 @@ I hope this guide will simplify that process for you.
 Through it, you will gain a better understanding of which apps have access to your data, implement a process to control it, and you may even find a few malicious apps along the way.
 
 ## OAuth Scopes
-Read more about the feature: https://www.blog.google/products/g-suite/manage-access-third-party-apps-new-g-suite-security-controls/
+More about OAuth restrictions in GSuite: https://www.blog.google/products/g-suite/manage-access-third-party-apps-new-g-suite-security-controls/
 
 >OAuth apps allow list helps keep your data safe by letting admins specifically select which third-party apps are allowed to access users’ G Suite data. Once an app is part of a allow list, users can choose to grant authorized access to their G Suite apps data. This prevents malicious apps from tricking users into accidentally granting access to their corporate data.
 
