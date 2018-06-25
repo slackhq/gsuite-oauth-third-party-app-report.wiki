@@ -33,9 +33,11 @@ More about OAuth restrictions in GSuite: https://www.blog.google/products/g-suit
 
 G Suite gives admins the ability to choose which of their core services to disable API access to: Gmail, Drive, Calendar, Contacts, Admin, Vault, & Cloud.
 
-Disabling API access will block all existing, and future third-party apps *not* on the allow list. For Gmail and Drive, G Suite offers an additional "high risk access" setting. This setting disables API access to selective "sensitive" OAuth scopes. "Sensitive" being any OAuth Scope that would allow a third-party app to send emails on a user's behalf, or access to sensitive data. This "high risk access" setting allows users the freedom to install low risk apps, while requiring them to get approval for high risk apps. 
+Disabling API access will block all existing and future third-party apps not on the allow list.
 
-This guide is primarily focused on helping you enable "high risk access", but the same methodology could be applied to Google's other APIs. 
+For Gmail and Drive APIs, G Suite provides a greater level of access control called " high risk access" - scopes are deemed "high risk" if they would allow a third-party app to send emails on a user's behalf, or access to sensitive data. Enabling "high risk access" allows users the freedom to install low risk apps, while prohibiting them from authorizing apps for high risk scopes.
+
+This guide is primarily focused on helping you enable "high risk access", but the same methodology could be applied to Google's other APIs.
 
 ## High Risk Access
 The specific OAuth scopes blocked by enabling this feature are not publicly documented. According to G Suite support, they are:
