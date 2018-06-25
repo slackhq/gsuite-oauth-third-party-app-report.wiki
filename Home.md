@@ -14,9 +14,17 @@
 - [Acknowledgments](#acknowledgments)
 
 # Introduction
-Guide to begin reviewing and enforcing G Suite third-party apps via OAuth permissions. This guide's for anyone looking to gain visibility and control into how third-party applications are accessing their organization's G Suite data. It’ll also protect against phishing attacks like the Google Docs worm that affected roughly 1 million Gmail users in 2017: https://www.theverge.com/2017/5/3/15534768/google-docs-phishing-attack-share-this-document-with-you-spam
+Guide to begin reviewing and enforcing GSuite third-party apps via OAuth permissions. This guide is for anyone looking to gain visibility and control into how third-party applications are accessing their organization's GSuite data.
 
-Enabling allow lists in G Suite for my organization was unexpectedly complex and time consuming. It required us to establish new processes, coordinate across orgs, and break things. I'm hoping this guide will simplify that process. By doing so, you'll have a better understanding of what's accessing your data, a process to control it, and you may even find a few malicious apps along the way.
+It will also protect against phishing attacks like the Google Docs worm that affected roughly 1 million Gmail users in 2017: https://www.theverge.com/2017/5/3/15534768/google-docs-phishing-attack-share-this-document-with-you-spam
+
+Enabling *allow lists* in GSuite for my organization was unexpectedly complex and time consuming.
+
+It required us to establish new processes, coordinate across orgs, and break things.
+
+I hope this guide will simplify that process for you.
+
+Through it, you will gain a better understanding of which apps have access to your data, implement a process to control it, and you may even find a few malicious apps along the way.
 
 ## OAuth Scopes
 Read more about the feature: https://www.blog.google/products/g-suite/manage-access-third-party-apps-new-g-suite-security-controls/
@@ -91,20 +99,20 @@ _Source: https://developers.google.com/identity/protocols/googlescopes#drivev3_
 
 ## Alternative Tool for Reporting
 1. Install GAM by jay0lee https://github.com/jay0lee/GAM
-2. After it's installed, run the command:
+2. After it will installed, run the command:
 >gam all users print tokens >> tokens.csv
-3. You'll then need to run some fancy Sheet functions (vlookup/countif) to get "high risk" apps and install count.
+3. You will then need to run some fancy Sheet functions (vlookup/countif) to get "high risk" apps and install count.
 
 # Step 2. Review Third-Party Apps
 ## Existing Apps
 With your shiny new report in hand, you can now venture forth and tackle the security risk assessment of third-party apps. Risk assessment is beyond the scope of this guide, but some advice would be to prioritize the most installed apps that are categorized as high risk.
 
 ## Future Apps
-Before you enable blocking of API scopes, you'll want to setup a procedure for users to request access to third-party apps. You may also want to communicate the change ahead of time so that users will know what to expect after you enable the allow list. Luckily, G Suite lets you to display a custom message when users try to add or access unapproved apps with disabled permissions. You should come up with your own procedure here that will best suit your organization.
+Before you enable blocking of API scopes, you will want to setup a procedure for users to request access to third-party apps. You may also want to communicate the change ahead of time so that users will know what to expect after you enable the allow list. Luckily, G Suite lets you to display a custom message when users try to add or access unapproved apps with disabled permissions. You should come up with your own procedure here that will best suit your organization.
 
 Just to give you some ideas, the process I came up with involves a combination of Google Forms for app requests, and Slack's Email Integration for questions/discussion. When users are blocked from adding an app, a custom message will ask the users to fill out a Google Form. The Google Form responses are then dropped into the original Sheet from Step 1, and also dropped into our Slack channel via Email Integration. 
 
-Here's an example of what the user will see:
+Here is an example of what the user will see:
 
 <img src="https://github.com/slackhq/gsuite-oauth-third-party-app-report/blob/master/images/app_block_example.png" width="60%" height="60%">
 
@@ -119,12 +127,12 @@ To setup a custom message in G Suite:
 Google documents how to allow list in Step 2 of their article - https://support.google.com/a/answer/7281227?hl=en
 
 # Step 4. Enable the Allow List
-Yay, you've made it! Only after completing all the previous steps should you enable blocking - otherwise you run the risk of disrupting your users.
+Yay, you have made it! Only after completing all the previous steps should you enable blocking - otherwise you run the risk of disrupting your users.
 
 Google documents how to block scopes in Step 3 of their article - https://support.google.com/a/answer/7281227?hl=en
 
 # Step 5. Aftermath
-Make yourself available for the next few days as you're bound get a questions or app approval requests. Adding the app to the allow list _should_ immediately fix the issue without users having to re-auth.
+Make yourself available for the next few days as you are bound get a questions or app approval requests. Adding the app to the allow list _should_ immediately fix the issue without users having to re-auth.
 
 
 
