@@ -16,7 +16,7 @@
 # Introduction
 Guide to begin reviewing and enforcing G Suite third-party apps via OAuth permissions. This guide's for anyone looking to gain visibility and control into how third-party applications are accessing their organization's G Suite data. It’ll also protect against phishing attacks like the Google Docs worm that affected roughly 1 million Gmail users in 2017: https://www.theverge.com/2017/5/3/15534768/google-docs-phishing-attack-share-this-document-with-you-spam
 
-I created this guide since it a valuable security control that isn't widely discussed, or well documented (being that it’s still a fairly new feature). Be warned, even with this guide, it'll take a fair amount of effort to complete; but if you do, you'll have a better understanding of what's accessing your data, a process to control it, and you may even find a few malicious apps along the way.
+Enabling allow lists in G Suite for my organization was unexpectedly complex and time consuming. It required us to establish new processes, coordinate across orgs, and break things. I'm hoping this guide will simplify that process. By doing so, you'll have a better understanding of what's accessing your data, a process to control it, and you may even find a few malicious apps along the way.
 
 ## OAuth Scopes
 Read more about the feature: https://www.blog.google/products/g-suite/manage-access-third-party-apps-new-g-suite-security-controls/
