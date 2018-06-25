@@ -124,7 +124,7 @@ Yay, you've made it! Only after completing all the previous steps should you ena
 Google documents how to block scopes in Step 3 of their article - https://support.google.com/a/answer/7281227?hl=en
 
 # Step 5. Aftermath
-Make yourself available for the next few days as you're bound get a few questions or app requests. If you did miss an app, adding the app to the allow list _should_ immediately fix the issue without users having to re-auth. In _some_ cases, users had to re-auth. 
+Make yourself available for the next few days as you're bound get a questions or app approval requests. Adding the app to the allow list _should_ immediately fix the issue without users having to re-auth.
 
 
 
