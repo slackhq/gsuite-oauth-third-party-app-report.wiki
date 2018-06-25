@@ -14,9 +14,9 @@
 - [Acknowledgments](#acknowledgments)
 
 # Introduction
-Guide to begin reviewing and enforcing G Suite third-party apps via OAuth permissions. This guide's for anyone looking to gain visibility and control into how third-party applications are accessing your organization G Suite data. It’ll also protect against phishing attacks like the Google Docs worm that affected roughly 1 million Gmail users in 2017: https://www.theverge.com/2017/5/3/15534768/google-docs-phishing-attack-share-this-document-with-you-spam
+Guide to begin reviewing and enforcing G Suite third-party apps via OAuth permissions. This guide's for anyone looking to gain visibility and control into how third-party applications are accessing their organization's G Suite data. It’ll also protect against phishing attacks like the Google Docs worm that affected roughly 1 million Gmail users in 2017: https://www.theverge.com/2017/5/3/15534768/google-docs-phishing-attack-share-this-document-with-you-spam
 
-I created this guide because I believe its a valuable security feature that isn't widely discussed, or well documented (being that it’s still a fairly new feature). In addition, this was an surprisingly complex project that required us to establish new processes, coordinate across orgs, and do a ton of auditing; all of which can be simplified with a little documentation and code. Be warned, even with this guide, it'll take a fair amount of effort to complete; but if you do, you'll have a better understanding of what's accessing your data, a process to control it, and you may even find a few malicious apps along the way.
+I created this guide since it a valuable security control that isn't widely discussed, or well documented (being that it’s still a fairly new feature). Be warned, even with this guide, it'll take a fair amount of effort to complete; but if you do, you'll have a better understanding of what's accessing your data, a process to control it, and you may even find a few malicious apps along the way.
 
 ## OAuth Scopes
 Read more about the feature: https://www.blog.google/products/g-suite/manage-access-third-party-apps-new-g-suite-security-controls/
