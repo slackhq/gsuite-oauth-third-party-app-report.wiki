@@ -10,7 +10,7 @@
   - [Future Apps](#future-apps)
 - [Step 3. Create the Allow List](#step-3-create-the-allow-list)
 - [Step 4. Enable the Allow List](#step-4-enable-the-allow-list)
-- [Step 5. Aftermath](#aftermath)
+- [Step 5. Aftermath](#step-5-aftermath)
 - [Acknowledgments](#acknowledgments)
 
 # Introduction
