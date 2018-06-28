@@ -31,11 +31,11 @@ More about OAuth restrictions in GSuite: https://www.blog.google/products/g-suit
 
 >OAuth apps allow list helps keep your data safe by letting admins specifically select which third-party apps are allowed to access users’ G Suite data. Once an app is part of a allow list, users can choose to grant authorized access to their G Suite apps data. This prevents malicious apps from tricking users into accidentally granting access to their corporate data.
 
-G Suite gives admins the ability to choose which of their core services to disable API access to: Gmail, Drive, Calendar, Contacts, Admin, Vault, & Cloud.
+G Suite gives admins the ability to choose which of their core services to disable API access to: Gmail, Drive, Calendar, Contacts, Admin, Vault & Cloud.
 
 Disabling API access will block all existing and future third-party apps not on the allow list.
 
-For Gmail and Drive APIs, G Suite provides a greater level of access control called " high risk access" - scopes are deemed "high risk" if they would allow a third-party app to send emails on a user's behalf, or access to sensitive data. Enabling "high risk access" allows users the freedom to install low risk apps, while prohibiting them from authorizing apps for high risk scopes.
+For Gmail and Drive APIs, G Suite provides a greater level of access control called "high risk access" - scopes are deemed "high risk" if they would allow a third-party app to send emails on a user's behalf, or access to sensitive data. Enabling the "high risk access" feature allows users the freedom to install low risk apps, while prohibiting them from authorizing apps with high risk scopes.
 
 This guide is primarily focused on helping you enable "high risk access", but the same methodology could be applied to Google's other APIs.
 
@@ -77,7 +77,7 @@ _Source: https://developers.google.com/identity/protocols/googlescopes#drivev3_
 
 ## Install
 ### Step 1: Create Sheet & Script
-1. Log in to G Suite using your admin account.
+1. Log into G Suite using your admin account.
 2. Navigate to Google Drive (drive.google.com) and create a new Sheet.
 3. On the Sheet's toolbar, click **Tools** > **Script Editor...**.
 4. In the Apps Script editor, copy and paste [third-party-app-report.gs](https://slack-github.com/security/G-Suite-Enforce-Third-Party-Apps/blob/master/third-party-app-report.gs)
@@ -95,7 +95,7 @@ _Source: https://developers.google.com/identity/protocols/googlescopes#drivev3_
 ### Step 3: Run Function and Authorize Access
 1. In App Script editor, click **Run > step1**.
    1. Authorize access if you're running this for the first time.
-   2. Function `step1` will create a new tab names "Users" in your original Sheet. "Users" will contain a list of all third-party apps your active users have installed. If `step1` hits Google's app script timeout (5 minutes), try using GAM (or improve my script 😄).
+   2. Function `step1` will create a new tab named "Users" in your original Sheet. "Users" will contain a list of all third-party apps your active users have installed. If `step1` hits Google's app script timeout (5 minutes), try using GAM (or improve my script 😄).
 2. In App Script editor, click **Run > step2**.
    1. Function `step2` will create a new tab named "Counts" in your original Sheet. "Counts" will contain data extrapolated from the "Users" tab; notably number of installs and high risk scopes.
 
@@ -112,7 +112,7 @@ With your shiny new report in hand, you can now venture forth and tackle the sec
 ## Future Apps
 Before you enable blocking of API scopes, you will want to setup a procedure for users to request access to third-party apps. You may also want to communicate the change ahead of time so that users will know what to expect after you enable the allow list. Luckily, G Suite lets you to display a custom message when users try to add or access unapproved apps with disabled permissions. You should come up with your own procedure here that will best suit your organization.
 
-Just to give you some ideas, the process I came up with involves a combination of Google Forms for app requests, and Slack's Email Integration for questions/discussion. When users are blocked from adding an app, a custom message will ask the users to fill out a Google Form. The Google Form responses are then dropped into the original Sheet from Step 1, and also dropped into our Slack channel via Email Integration. 
+Just to give you some ideas, the process I came up with involves a combination of Google Forms for app requests, and Slack's email integration for questions/discussion. When users are blocked from adding an app, a custom message will ask the users to fill out a Google Form. The Google Form responses are then dropped into the original Sheet from Step 1, and also dropped into our Slack channel via Email Integration. 
 
 Here is an example of what the user will see:
 
@@ -134,7 +134,7 @@ Yay, you have made it! Only after completing all the previous steps should you e
 Google documents how to block scopes in Step 3 of their article - https://support.google.com/a/answer/7281227?hl=en
 
 # Step 5. Aftermath
-Make yourself available for the next few days as you are bound get a questions or app approval requests. Adding the app to the allow list _should_ immediately fix the issue without users having to re-auth.
+Make yourself available for the next few days as you are bound to get a questions or app approval requests. Adding the app to the allow list _should_ immediately fix the issue without users having to re-auth.
 
 
 
