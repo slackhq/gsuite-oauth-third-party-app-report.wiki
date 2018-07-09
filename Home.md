@@ -80,7 +80,7 @@ _Source: https://developers.google.com/identity/protocols/googlescopes#drivev3_
 1. Log into G Suite using your admin account.
 2. Navigate to Google Drive (drive.google.com) and create a new Sheet.
 3. On the Sheet's toolbar, click **Tools** > **Script Editor...**.
-4. In the Apps Script editor, copy and paste [third-party-app-report.gs](https://slack-github.com/security/G-Suite-Enforce-Third-Party-Apps/blob/master/third-party-app-report.gs)
+4. In the Apps Script editor, copy and paste [third-party-app-report.gs](https://github.com/slackhq/gsuite-oauth-third-party-app-report/blob/master/third-party-app-report.gs)
 5. Change the variable 'DOMAIN' in line 1 to your organization's domain. ex) fakecompany.io
 6. Save (ctrl+s)
 
