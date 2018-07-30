@@ -4,7 +4,7 @@
 - [Step 1. Generate Report of Third-Party Apps](#step-1-generate-report-of-third-party-apps)
   - [Prerequisites](#prerequisites)
   - [Install](#install)
-  - [Alternative Tool for Reporting](#alternative-tool-for-reporting)
+  - [Alternative Utilizing GAM](#alternative-utilizing-gam)
 - [Step 2. Review Third-Party Apps](#step-2-review-third-party-apps)
   - [Existing Apps](#existing-apps)
   - [Future Apps](#future-apps)
@@ -72,7 +72,7 @@ _Source: https://developers.google.com/identity/protocols/googlescopes#drivev3_
 # Step 1. Generate Report of Third-Party Apps
 
 ## Prerequisites
-1. `Step 1` may timeout if your G Suite organization has more than 800 users. Instead, please skip straight to: [Alternative to Step 1 Using GAM](#alternative-to-step-1-utilizing-gam)_
+1. `Step 1` may timeout if your G Suite organization has more than 800 users. Instead, please skip straight to: [Alternative Utilizing GAM](#alternative-utilizing-gam)_
 2. G Suite API access enabled https://support.google.com/a/answer/60757?hl=en
 3. G Suite admin role “Group Admin” https://support.google.com/a/answer/2405986
 
@@ -96,11 +96,11 @@ _Source: https://developers.google.com/identity/protocols/googlescopes#drivev3_
 ### Step 3: Run Function and Authorize Access
 1. In App Script editor, click **Run > step1**.
    1. Authorize access if you're running this for the first time.
-   2. Function `step1` will create a new tab named "OAuth Tokens" in your original Sheet. "OAuth Tokens" will contain a list of all third-party apps your active users have installed. If `step1` times out (5 minutes with Apps Script), check out: [Alternative to Step 1 Using GAM](#alternative-to-step-1-utilizing-gam)
+   2. Function `step1` will create a new tab named "OAuth Tokens" in your original Sheet. "OAuth Tokens" will contain a list of all third-party apps your active users have installed. If `step1` times out (5 minutes with Apps Script), check out: [Alternative Utilizing GAM](#alternative-utilizing-gam)
 2. In App Script editor, click **Run > step2**.
    1. Function `step2` will create a new tab named "Counts" in your original Sheet. "Counts" will contain data extrapolated from the "OAuth Tokens" tab; notably number of installs and high risk scopes.
 
-## Alternative to Step 1 Utilizing GAM
+## Alternative Utilizing GAM
 1. Install GAM by jay0lee: https://github.com/jay0lee/GAM
 2. Run the command:
 >gam all users print tokens todrive
